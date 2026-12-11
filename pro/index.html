@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Cao Khắc Quân</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <!-- Thanh điều hướng (Flexbox) -->
+  <header class="header">
+    <div class="container nav">
+      <a href="#" class="logo">CKQ.</a>
+      <nav class="menu">
+        <a href="#about">Giới thiệu</a>
+        <a href="#game">Game</a>
+        <a href="#skills">Kỹ năng</a>
+        <a href="#projects">Dự án</a>
+        <a href="#contact">Liên hệ</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Phần mở đầu (Grid 2 cột) -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>Xin chào, mình là <span>Cao Khắc Quân</span></h1>
+        <p>Sinh viên CNTT. Thích làm giao diện web đơn giản, xử lý ảnh Python và cơ sở dữ liệu.</p>
+        <div class="btn-group">
+          <a href="#projects" class="btn btn-main">Xem dự án</a>
+          <a href="#contact" class="btn btn-sub">Liên hệ</a>
+        </div>
+      </div>
+      <div class="avatar-box">
+  <img src="assets/img/avatar.png" alt="Ảnh đại diện Cao Khắc Quân" class="avatar-img" />
+  <p>Nghệ An</p>
+</div>
+    </div>
+  </section>
+
+  <!-- Giới thiệu -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2>Giới thiệu</h2>
+      <p class="desc">
+        Mình quan tâm đến lập trình web, xử lý ảnh với OpenCV, quản trị cơ sở dữ liệu SQL Server/MySQL và quy trình xét nghiệm.
+      </p>
+    </div>
+  </section>
+  <section id="game" class="section">
+    <div class="container">
+        
+      <h2>Game</h2>
+      <img src="assets/img/game.jpeg" alt="Ảnh minh họa game" class="game-img" />
+      <p class="desc">
+        Mình quan tâm đến lập trình web, xử lý ảnh với OpenCV, quản trị cơ sở dữ liệu SQL Server/MySQL và quy trình xét nghiệm.
+      </p>
+    </div>
+  </section>
+
+  <!-- Kỹ năng (Grid nhiều cột tự co giãn) -->
+  <section id="skills" class="section bg-light">
+    <div class="container">
+      <h2>Kỹ năng</h2>
+      <div class="grid-3">
+        <div class="box">
+          <h3>Web cơ bản</h3>
+          <p>HTML5, CSS3 (Flexbox, Grid, Responsive), thiết kế giao diện đơn giản.</p>
+        </div>
+        <div class="box">
+          <h3>Lập trình</h3>
+          <p>Python (OpenCV), C++, viết script và xử lý dữ liệu.</p>
+        </div>
+        <div class="box">
+          <h3>Cơ sở dữ liệu</h3>
+          <p>SQL Server, MySQL, tạo bảng, truy vấn và thủ tục.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dự án (Grid 3 cột) -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2>Dự án</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Khac Quan Rental</h3>
+          <p>Trang giới thiệu dịch vụ thuê xe máy với bố cục rõ ràng trên điện thoại và máy tính.</p>
+          <a href="#">Xem thêm →</a>
+        </div>
+        <div class="card">
+          <h3>Xử lý ảnh OpenCV</h3>
+          <p>Chương trình Python lọc ảnh và nhận diện đặc trưng cơ bản.</p>
+          <a href="#">Xem thêm →</a>
+        </div>
+        <div class="card">
+          <h3>Quản lý dữ liệu QLBHS</h3>
+          <p>Thiết kế cơ sở dữ liệu quan hệ trên SQL Server.</p>
+          <a href="#">Xem thêm →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Liên hệ -->
+  <section id="contact" class="section bg-light">
+    <div class="container">
+      <h2>Liên hệ</h2>
+      <form class="form">
+        <input type="text" placeholder="Họ và tên" required />
+        <input type="email" placeholder="Email của bạn" required />
+        <textarea rows="4" placeholder="Nội dung tin nhắn" required></textarea>
+        <button type="submit" class="btn btn-main">Gửi tin nhắn</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Chân trang (Flexbox) -->
+  <footer class="footer">
+    <div class="container footer-box">
+      <p>© 2026 Cao Khắc Quân</p>
+      <a href="#">Lên đầu trang ↑</a>
+    </div>
+  </footer>
+
+</body>
+</html>
